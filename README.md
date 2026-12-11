@@ -34,7 +34,7 @@ g++ -std=c++17 -Wall ejercicio1.cpp -o ejercicio1
 
 ## 🧰 Herramientas
 
-- **C++** con `g++`
+- **C++**
 - **Dev-C++** como editor
 - **Git y GitHub** para el control de versiones
 
