@@ -1,7 +1,7 @@
 # PRACTICAS_FP
 # 📘 Fundamentos de Programación
 
-Repositorio que contiene las prácticas de la asignatura **Fundamentos de Programación** en las que he ido pasando de los primeros programas en C++ a ejercicios más elaborados con funciones, vectores y estructuras.
+Repositorio que contiene las prácticas de la asignatura **Fundamentos de Programación**, en las que he ido pasando de los primeros programas en C++ a ejercicios más elaborados con funciones, vectores y estructuras.
 
 ## 🗂️ Contenido
 
