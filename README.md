@@ -27,9 +27,9 @@ Cada carpeta incluye el código fuente y, al principio de cada archivo, un comen
 Todo el código está escrito en C++, para probarlo:
 
 ```bash
-cd sesion05
-g++ -std=c++17 -Wall ejercicio1.cpp -o ejercicio1
-./ejercicio1
+git clone https://github.com/raquellopezoya-cmd/PRACTICAS_FP.git
+cd PRACTICAS_FP/SESION_03
+g++ main.cpp -o programa && ./programa
 ```
 
 ## 🧰 Herramientas
